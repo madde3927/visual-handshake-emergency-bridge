@@ -1,0 +1,46 @@
+services:
+  middleware_api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: emergency_middleware_api:local
+    container_name: middleware_api
+    working_dir: /app
+    volumes:
+      - ./:/app
+      - ../dataset:/dataset
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1
+    ports:
+      - "${MIDDLEWARE_API_PORT:-8080}:8080"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8080/health', timeout=6)"]
+      interval: 20s
+      timeout: 10s
+      retries: 5
+      start_period: 20s
+
+  middleware_orchestrator:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: emergency_middleware_api:local
+    container_name: middleware_orchestrator
+    working_dir: /app
+    volumes:
+      - ./:/app
+      - ../dataset:/dataset
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1
+      - ROS_DOMAIN_ID=42
+    command: bash -lc "source /opt/ros/jazzy/setup.bash && python /app/orchestration_ros_node.py"
+    depends_on:
+      - middleware_api
+
+networks:
+  default:
+    name: unit_care_bus

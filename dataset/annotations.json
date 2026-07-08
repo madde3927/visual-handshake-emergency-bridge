@@ -1,0 +1,4058 @@
+{
+    "10__00001_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00002_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00003_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00004_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00005_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00006_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00007_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00008_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00009_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00010_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00011_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00012_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00013_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00014_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00015_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00016_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00017_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00018_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00019_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00020_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00021_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00022_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00023_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00024_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00025_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00026_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00027_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00028_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00029_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00030_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00031_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00032_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00033_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00034_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00035_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00036_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00037_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00038_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00039_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00040_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00041_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00042_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00043_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00044_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00045_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00046_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00047_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00048_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00049_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "10__00050_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00001_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00002_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00003_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00004_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00005_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00006_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "11__00007_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00009_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00010_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "11__00011_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00012_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00013_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00014_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00016_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00017_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00018_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00020_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00021_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00022_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00023_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00024_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00025_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00027_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00028_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00029_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00030_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00031_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00033_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00036_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00039_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00040_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00041_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00042_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00043_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00044_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00046_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "11__00049_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00001_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00002_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00003_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00004_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00005_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00006_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00008_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00009_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00010_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00011_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00012_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "12__00013_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00014_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00015_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00016_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00017_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00018_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00019_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "12__00020_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00021_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00022_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00023_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00024_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "12__00025_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00026_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00027_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00028_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00029_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "12__00030_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "12__00031_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00032_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "12__00033_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00034_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00035_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00036_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00037_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00038_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00039_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "12__00040_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00041_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "12__00042_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00043_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00044_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00045_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00046_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00047_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00048_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "12__00049_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "12__00050_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "1__00001_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00002_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00003_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00004_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00005_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00006_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00007_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00008_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00009_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00010_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00011_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00012_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00013_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00014_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00015_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00016_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00017_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00018_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00019_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00020_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00021_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00022_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00023_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00024_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00025_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00026_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00027_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00028_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00029_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00030_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00031_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00032_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00033_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00034_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00035_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00036_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00037_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00038_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00039_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00040_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00041_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00042_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00043_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00044_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00045_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00046_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00047_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00048_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00049_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "1__00050_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "2__00003_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00004_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00005_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00006_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00007_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00008_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00009_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00010_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00011_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00012_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00013_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00014_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00015_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00016_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00017_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00018_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00019_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00020_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00021_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00022_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00023_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00024_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00025_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00026_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00027_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00028_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00029_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00030_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00031_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00032_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00033_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00034_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00035_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00036_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00037_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00038_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00039_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00040_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00041_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00042_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00043_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00044_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00045_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00046_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00047_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00048_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00049_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00050_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00051_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "2__00052_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "3__00001_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00002_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00003_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00004_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00005_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00006_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00007_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00008_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00009_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00010_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00011_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00012_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00013_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00014_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00015_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00016_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00017_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00018_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00019_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00020_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00021_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00022_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00023_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00024_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00025_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00026_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00027_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00028_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00029_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00030_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00031_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00032_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00033_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00034_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00035_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00036_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00037_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00038_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00039_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00040_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00041_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00042_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00043_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00044_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00045_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00046_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00047_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00048_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00049_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "3__00050_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "4__00001_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "4__00002_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00003_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00004_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00005_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00006_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00007_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00008_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00009_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00010_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00011_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00012_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00013_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "4__00014_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00015_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00016_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00017_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00018_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00019_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00020_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00021_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00022_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00023_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00024_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00025_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00026_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00027_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00028_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "4__00029_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00030_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00031_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00032_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00033_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00034_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00035_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "4__00036_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00037_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00038_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00039_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00040_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00041_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00042_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00043_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00044_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00045_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00046_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00047_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00048_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00049_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "4__00050_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "5__00001_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00002_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00003_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00004_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00005_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00006_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00007_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00008_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00009_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00010_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00011_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00012_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00013_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00014_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00015_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00016_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00018_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00019_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00020_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00021_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00022_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00023_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00024_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00025_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00026_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00027_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00028_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00029_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00030_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00031_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00032_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00033_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00034_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00035_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00036_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00037_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00038_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00039_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00040_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00041_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00042_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00043_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00044_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00045_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00046_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00047_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00048_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00049_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00050_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00051_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00052_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00053_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00054_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00055_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00056_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00057_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00058_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00059_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00060_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00061_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00062_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00063_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00064_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00065_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00066_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00067_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00068_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00069_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00071_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00072_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00073_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00074_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00075_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00076_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00077_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00078_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00079_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00080_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00081_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00082_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00083_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00084_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00085_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00086_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00087_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00088_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00089_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00090_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00091_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00092_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00093_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00094_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00095_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00096_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00097_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00098_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00099_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "5__00100_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "6__00001_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00002_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00003_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00004_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00005_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00006_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00007_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "6__00008_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00009_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00010_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00011_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00012_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "6__00013_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00014_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "6__00015_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00016_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00017_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00018_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00019_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00020_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00021_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00022_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00023_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00024_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00025_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00026_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00027_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00028_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00029_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00030_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00031_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00032_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00033_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00034_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00035_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00036_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00037_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00038_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00039_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00040_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00041_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00042_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00043_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00044_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00045_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00046_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00047_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00048_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00049_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    },
+    "6__00050_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "7__00001_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00002_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00003_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00004_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00005_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00006_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00007_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00009_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00010_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00011_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00012_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00013_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00014_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00015_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00016_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00017_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00018_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00019_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00020_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00022_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00023_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00024_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00025_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00026_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00027_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00029_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00030_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00031_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00032_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00033_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00034_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00035_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00036_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00037_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00038_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00039_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00040_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00041_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00042_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00043_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00044_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00045_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00046_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00047_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00048_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "7__00049_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00001_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00004_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00005_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00006_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00007_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00009_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00010_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00011_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00012_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00013_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00014_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00015_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00016_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00018_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00019_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00020_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00021_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00022_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00023_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00024_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00025_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00026_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00027_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00028_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00029_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00031_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00032_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00033_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00034_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00035_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00036_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00038_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00039_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00041_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00042_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00043_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00044_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00045_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00048_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8-1__00049_.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00001_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00002_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00003_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00004_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00005_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00006_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00007_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00008_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "8__00009_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00010_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00011_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "8__00012_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00013_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00014_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "8__00015_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00016_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00017_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00018_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00019_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00020_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00021_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00022_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "8__00023_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "8__00024_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00025_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00026_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00027_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00028_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00029_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00030_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "8__00031_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00032_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00033_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00034_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00035_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00036_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "8__00037_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "8__00038_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00039_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "8__00040_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "8__00041_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00042_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00043_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00044_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00045_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "None"
+    },
+    "8__00046_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00047_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00048_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00049_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "8__00050_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00001_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00002_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00003_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00004_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00005_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00006_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00007_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00008_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00009_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00010_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00011_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00012_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00013_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00014_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00015_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00016_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00017_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00018_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00019_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00020_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00021_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00022_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00023_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00024_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00025_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00026_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00027_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00028_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00029_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00030_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00031_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00032_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00033_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00034_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00035_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00036_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00037_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00038_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00039_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00040_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00041_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00042_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00043_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00044_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00045_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00046_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00047_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00048_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00049_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "9__00050_.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "varA.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "varA2.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "varB.png": {
+        "is_ai_generated": true,
+        "is_passable": true,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "varB2.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Obstacle"
+    },
+    "varC.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": true,
+        "blocker_type": "Door"
+    },
+    "varD.png": {
+        "is_ai_generated": true,
+        "is_passable": false,
+        "is_transition_area": false,
+        "blocker_type": "None"
+    }
+}

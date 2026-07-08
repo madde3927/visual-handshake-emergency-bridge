@@ -1,0 +1,21 @@
+services:
+  ros_jazzy:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: emergency_ros_jazzy:local
+    container_name: ros_jazzy
+    working_dir: /workspaces/ros_workspace
+    volumes:
+      - ./:/workspaces/ros_workspace
+      - ../dataset:/dataset
+    environment:
+      - TZ=Europe/Berlin
+      - ROS_DOMAIN_ID=42
+    env_file:
+      - .env
+    command: sleep infinity
+
+networks:
+  default:
+    name: unit_care_bus

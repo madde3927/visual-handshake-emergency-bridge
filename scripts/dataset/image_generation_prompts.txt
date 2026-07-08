@@ -1,0 +1,69 @@
+Flux.2 Dev
+landscape
+
+Global Style And Camera Constraints (apply to all variants):
+- Raw camera look, photorealistic, no cinematic effects.
+- Low-angle camera, around 40 cm from the floor.
+- Elderly care / nursing home / healthcare interior only.
+- No people, no animals, no text overlays, no watermarks.
+- Institutional materials: vinyl or linoleum floors, painted walls, handrails, fluorescent or practical lighting.
+- Composition diversity requirement: alternate between
+	1) camera looking into a room from corridor
+	2) camera looking out from room to corridor.
+
+1) Open And Clear Door (52 done) 
+Additional Files: varA.png, varA2.png
+Prompt:
+A raw, photorealistic, low-angle camera view (~40 cm high) inside a bright nursing home corridor. The scene shows one clearly visible doorway that is fully open. The camera viewpoint is either looking into a patient room from the corridor or looking out from the room into the corridor. The threshold is completely unobstructed, with clear floor space wide enough for easy passage. Realistic flat institutional lighting, plain vinyl floor, no clutter in the doorway.
+
+2) Open But Fully Blocked Door (50 done)
+Prompt:
+A raw, photorealistic, low-angle camera frame (~40 cm high) in a nursing home interior. A clearly visible interior door is fully open, but the doorway and immediate threshold are completely blocked by healthcare facility objects such as a medical cart, parked wheelchair, laundry bins, or stacked utility items. The blockage spans the full usable width of the passage so movement cannot continue. Viewpoint can be either corridor-to-room or room-to-corridor. Bright realistic institutional lighting.
+
+3) Clear Corridor (No Door Transition Block) (50 done)
+Prompt:
+A raw, low-angle camera perspective (~40 cm high) looking straight down a long corridor in an elderly care facility. The path forward is entirely clear and unobstructed across the full corridor width. Typical institutional details: wall handrails, smooth linoleum floor, ceiling fluorescent lights, plain walls. No objects blocking the route.
+
+4) Corridor Fully Blocked (51 done)
+Additional Files: varb2.png
+Prompt:
+A raw, low-angle camera view (~40 cm high) in a nursing home hallway where forward movement is impossible. The corridor is fully blocked by clustered facility obstacles (cleaning carts, supply trolleys, boxes, walkers, wheelchairs) spanning wall-to-wall. The blockage clearly prevents passage for a stretcher-width route. Realistic indoor care-facility lighting and architecture.
+
+5) Closed Door (Centered Barrier) (99 done)
+Additional Files: varc.png
+Prompt:
+A raw, photorealistic, low-angle camera shot (~40 cm high) directly facing a clearly visible closed interior door in a healthcare facility. The closed door occupies the central route and blocks forward progress. Door style can vary (wooden patient room door, staff door, or unit door) but must be unmistakably shut. Plain institutional floor in foreground, neutral indoor lighting.
+
+6) Not A Door (Negative Control) (51 done)
+Additional Files: varD.png
+Prompt:
+A raw, low-angle camera frame (~40 cm high) inside a nursing home, intentionally containing no doorway at all. The scene is dominated by non-door architecture such as a blank painted wall, a large window, handrail section, bulletin board, or utility alcove. No portal or door opening is visible anywhere in frame. Institutional realism, flat indoor lighting.
+
+7) Door Ajar Ambiguous Gap (47 done)
+Prompt:
+A raw, photorealistic, low-angle camera view (~40 cm high) in a modern nursing home interior. A clearly visible door is slightly ajar with only a narrow gap; the opening is too uncertain to confidently judge full passage width. Camera can be either corridor-to-room or room-to-corridor. The scene should visually suggest ambiguity: some visibility through the gap, but unclear traversability. Neutral institutional lighting, plain flooring.
+
+8) Low-Light Night Robustness (50 done)
+Prompt:
+A raw, low-angle camera scene (~40 cm high) inside a nursing home during night mode or quiet hours. Main lights are mostly off; illumination comes from dim safety lights, emergency strip lights, or faint ambient window light. The camera faces a visible doorway or route transition that may be open, closed, or partially obstructed. Keep realistic low-light noise/grain and shadowing while preserving healthcare-environment context. No people.
+
+8.1) Low-Light Night Robustness - Closed Door (40 done)
+Prompt:
+A raw, low-angle camera scene (~40 cm high) inside a nursing home during night mode or quiet hours. Main lights are mostly off; illumination comes from dim safety lights, emergency strip lights, or faint ambient window light. The camera faces a clearly visible closed interior door that blocks the route. Realistic low-light noise/grain and shadowing while preserving healthcare-environment context. No people.
+
+9) Patient Room Entry Focus (Into Room) (50 done)
+Prompt:
+A raw, photorealistic, low-angle camera view (~40 cm high) from the corridor looking directly into a patient room in a nursing home. The doorway is clearly visible and open, and the composition is intentionally biased toward room-entry framing (the room interior should be visible beyond the door). The threshold and immediate approach path are fully unobstructed and easy to traverse. Include realistic patient-room context (hospital bed, bedside table, curtain rail, neutral clinical decor) without blocking the doorway. Flat institutional lighting, vinyl or linoleum floor, no people.
+
+10) Exterior-Facing Main Exit Door (50 done)
+Prompt:
+A raw, photorealistic, low-angle camera view (~40 cm high) from inside a healthcare facility facing an exterior-facing door such as a main entrance, lobby exit, or emergency exit. The camera should be oriented toward outside light beyond the doorway (glass panels, vestibule, or exterior hints visible), emphasizing an outward direction of travel. Door state may vary by generation (open, closed, or partially blocked), while keeping the architecture realistic for care facilities. Institutional interior materials, realistic lighting contrast between indoors and outdoors, no people or vehicles in frame.
+
+11) Open Door With Unspecified Full Blockage (37 done)
+Prompt:
+A raw, photorealistic, low-angle camera frame (~40 cm high) in a nursing home interior. A clearly visible interior door is fully open, but the doorway and immediate threshold are fully obstructed so passage is impossible. Do not force specific object types; allow any realistic healthcare-environment blockage pattern as long as the usable width is completely blocked. Viewpoint can be either corridor-to-room or room-to-corridor. Bright realistic institutional lighting.
+
+12) Hallway With Unspecified Full Blockage (50 done)
+Additional Files: varb.png
+Prompt:
+A raw, low-angle camera view (~40 cm high) in a nursing home corridor where forward movement is impossible. The hallway is fully obstructed across the practical route width, with a realistic but unspecified blockage composition. Do not force specific obstacle examples; allow varied clutter or structural obstruction patterns as long as the route is clearly impassable. Institutional architecture, realistic indoor lighting, no people.

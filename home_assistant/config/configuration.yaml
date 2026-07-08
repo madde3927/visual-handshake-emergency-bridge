@@ -1,0 +1,257 @@
+
+# Loads default set of integrations. Do not remove.
+default_config:
+
+# Load frontend themes from the themes folder
+frontend:
+  themes: !include_dir_merge_named themes
+
+automation: !include automations.yaml
+script: !include scripts.yaml
+scene: !include scenes.yaml
+
+input_boolean:
+  main_entrance_light:
+    name: Main Entrance Light
+  lobby_light:
+    name: Lobby Light
+  unit_a_entrance_light:
+    name: Unit A Entrance Light
+  unit_a_common_area_light:
+    name: Unit A Common Area Light
+  staff_room_light:
+    name: Staff Room Light
+  corridor_north_light:
+    name: Corridor North Light
+  corridor_south_light:
+    name: Corridor South Light
+  front_sliding_doors_lock:
+    name: Front Sliding Doors Lock
+  unit_a_security_door_lock:
+    name: Unit A Security Door Lock
+  staff_room_door_lock:
+    name: Staff Room Door Lock
+  room_101_door_lock:
+    name: Room 101 Door Lock
+  room_102_door_lock:
+    name: Room 102 Door Lock
+  room_103_door_lock:
+    name: Room 103 Door Lock
+  room_104_door_lock:
+    name: Room 104 Door Lock
+  room_105_door_lock:
+    name: Room 105 Door Lock
+  room_106_door_lock:
+    name: Room 106 Door Lock
+  room_107_door_lock:
+    name: Room 107 Door Lock
+  room_108_door_lock:
+    name: Room 108 Door Lock
+  room_109_door_lock:
+    name: Room 109 Door Lock
+  room_110_door_lock:
+    name: Room 110 Door Lock
+
+template:
+  - light:
+      - name: Main Entrance
+        state: "{{ is_state('input_boolean.main_entrance_light', 'on') }}"
+        turn_on:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.main_entrance_light
+        turn_off:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.main_entrance_light
+      - name: Lobby
+        state: "{{ is_state('input_boolean.lobby_light', 'on') }}"
+        turn_on:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.lobby_light
+        turn_off:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.lobby_light
+      - name: Unit A Entrance
+        state: "{{ is_state('input_boolean.unit_a_entrance_light', 'on') }}"
+        turn_on:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.unit_a_entrance_light
+        turn_off:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.unit_a_entrance_light
+      - name: Unit A Common Area
+        state: "{{ is_state('input_boolean.unit_a_common_area_light', 'on') }}"
+        turn_on:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.unit_a_common_area_light
+        turn_off:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.unit_a_common_area_light
+      - name: Staff Room
+        state: "{{ is_state('input_boolean.staff_room_light', 'on') }}"
+        turn_on:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.staff_room_light
+        turn_off:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.staff_room_light
+      - name: Corridor North
+        state: "{{ is_state('input_boolean.corridor_north_light', 'on') }}"
+        turn_on:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.corridor_north_light
+        turn_off:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.corridor_north_light
+      - name: Corridor South
+        state: "{{ is_state('input_boolean.corridor_south_light', 'on') }}"
+        turn_on:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.corridor_south_light
+        turn_off:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.corridor_south_light
+  - lock:
+      - name: Front Sliding Doors
+        state: "{{ is_state('input_boolean.front_sliding_doors_lock', 'on') }}"
+        lock:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.front_sliding_doors_lock
+        unlock:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.front_sliding_doors_lock
+      - name: Unit A Security Door
+        state: "{{ is_state('input_boolean.unit_a_security_door_lock', 'on') }}"
+        lock:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.unit_a_security_door_lock
+        unlock:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.unit_a_security_door_lock
+      - name: Staff Room Door
+        state: "{{ is_state('input_boolean.staff_room_door_lock', 'on') }}"
+        lock:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.staff_room_door_lock
+        unlock:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.staff_room_door_lock
+      - name: Room 101 Door
+        state: "{{ is_state('input_boolean.room_101_door_lock', 'on') }}"
+        lock:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.room_101_door_lock
+        unlock:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.room_101_door_lock
+      - name: Room 102 Door
+        state: "{{ is_state('input_boolean.room_102_door_lock', 'on') }}"
+        lock:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.room_102_door_lock
+        unlock:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.room_102_door_lock
+      - name: Room 103 Door
+        state: "{{ is_state('input_boolean.room_103_door_lock', 'on') }}"
+        lock:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.room_103_door_lock
+        unlock:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.room_103_door_lock
+      - name: Room 104 Door
+        state: "{{ is_state('input_boolean.room_104_door_lock', 'on') }}"
+        lock:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.room_104_door_lock
+        unlock:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.room_104_door_lock
+      - name: Room 105 Door
+        state: "{{ is_state('input_boolean.room_105_door_lock', 'on') }}"
+        lock:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.room_105_door_lock
+        unlock:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.room_105_door_lock
+      - name: Room 106 Door
+        state: "{{ is_state('input_boolean.room_106_door_lock', 'on') }}"
+        lock:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.room_106_door_lock
+        unlock:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.room_106_door_lock
+      - name: Room 107 Door
+        state: "{{ is_state('input_boolean.room_107_door_lock', 'on') }}"
+        lock:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.room_107_door_lock
+        unlock:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.room_107_door_lock
+      - name: Room 108 Door
+        state: "{{ is_state('input_boolean.room_108_door_lock', 'on') }}"
+        lock:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.room_108_door_lock
+        unlock:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.room_108_door_lock
+      - name: Room 109 Door
+        state: "{{ is_state('input_boolean.room_109_door_lock', 'on') }}"
+        lock:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.room_109_door_lock
+        unlock:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.room_109_door_lock
+      - name: Room 110 Door
+        state: "{{ is_state('input_boolean.room_110_door_lock', 'on') }}"
+        lock:
+          service: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.room_110_door_lock
+        unlock:
+          service: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.room_110_door_lock
